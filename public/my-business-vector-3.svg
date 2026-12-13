@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">MY BUSINESS app icon</title>
+  <desc id="desc">Dark green and gold business storefront with an upward growth chart and coin.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48a91f"/><stop offset=".48" stop-color="#00552b"/><stop offset="1" stop-color="#002b19"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#fff0a8"/><stop offset=".35" stop-color="#ffd45a"/><stop offset=".72" stop-color="#e99b08"/><stop offset="1" stop-color="#a95b00"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff9e9"/><stop offset="1" stop-color="#f4dfb8"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2a7"/><stop offset=".45" stop-color="#f6bd32"/><stop offset="1" stop-color="#c87900"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect x="18" y="18" width="988" height="988" rx="170" fill="url(#bg)" stroke="#7bc344" stroke-width="7"/>
+
+  <!-- Store awning -->
+  <g filter="url(#shadow)">
+    <path d="M205 285 L292 170 Q310 150 342 150 H682 Q714 150 732 170 L819 285 Z" fill="url(#cream)" stroke="#fff0ce" stroke-width="8"/>
+    <path d="M205 285 H819 V322 Q819 390 751 390 Q683 390 683 322 Q683 390 615 390 Q547 390 547 322 Q547 390 479 390 Q411 390 411 322 Q411 390 343 390 Q275 390 275 322 Q275 390 205 322 Z" fill="url(#gold)" stroke="#b66b08" stroke-width="7"/>
+    <path d="M205 285 H275 V322 Q275 390 240 390 Q205 390 205 322 Z" fill="url(#cream)"/>
+    <path d="M343 285 H411 V322 Q411 390 377 390 Q343 390 343 322 Z" fill="#f5b322"/>
+    <path d="M479 285 H547 V322 Q547 390 513 390 Q479 390 479 322 Z" fill="url(#cream)"/>
+    <path d="M615 285 H683 V322 Q683 390 649 390 Q615 390 615 322 Z" fill="#f5b322"/>
+    <path d="M751 285 H819 V322 Q819 390 785 390 Q751 390 751 322 Z" fill="url(#cream)"/>
+    <path d="M275 389 V655 M751 389 V540" stroke="url(#gold)" stroke-width="28" fill="none"/>
+  </g>
+
+  <!-- Rising bars -->
+  <g fill="url(#cream)" filter="url(#shadow)">
+    <rect x="330" y="570" width="90" height="150" rx="22"/>
+    <rect x="438" y="535" width="90" height="185" rx="22"/>
+    <rect x="546" y="485" width="90" height="235" rx="22"/>
+  </g>
+  <path d="M310 548 C410 540 520 505 650 390 L625 370 L716 350 L700 444 L679 419 C560 535 430 585 310 548 Z" fill="url(#gold)" stroke="#ffdc72" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Currency coin -->
+  <g filter="url(#shadow)">
+    <circle cx="752" cy="565" r="130" fill="url(#coin)" stroke="#fff0a0" stroke-width="12"/>
+    <circle cx="752" cy="565" r="108" fill="none" stroke="#b76b00" stroke-width="8"/>
+    <circle cx="752" cy="565" r="98" fill="none" stroke="#ffe58a" stroke-width="4"/>
+    <path d="M700 510 H804 V532 H764 V550 H795 V571 H764 V641 H740 V571 H709 V550 H740 V532 H700 Z" fill="#fff0a0" stroke="#a96000" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Gold sweep and wordmark -->
+  <path d="M30 790 C180 665 360 650 535 675 C650 691 750 735 895 725" fill="none" stroke="url(#gold)" stroke-width="20" stroke-linecap="round"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800">
+    <text x="512" y="820" font-size="100" letter-spacing="8" fill="url(#gold)">MY</text>
+    <path d="M150 780 H365 M659 780 H874" stroke="#f6c544" stroke-width="8" stroke-linecap="round"/>
+    <text x="512" y="915" font-size="106" letter-spacing="4" fill="url(#cream)">BUSINESS</text>
+  </g>
+</svg>
